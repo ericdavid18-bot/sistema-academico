@@ -58,3 +58,6 @@ sistema-academico/
    PORT=5000 gunicorn app:app
    ```
 5. Abre **Google Chrome** en `http://127.0.0.1:5000`.
+
+## Aplicación en vivo
+https://sistema-academico-nizf.onrender.com
